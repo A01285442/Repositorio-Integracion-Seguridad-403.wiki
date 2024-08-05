@@ -10,41 +10,43 @@ Otros Integrantes: Fernando Cruz Elizondo
 
 Otros Integrantes: Adrián Alejandro Galván Salgado
 
+Misión:
+Transformar ideas en aplicaciones móviles innovadoras y eficientes, brindando soluciones de alta calidad que mejoren la experiencia del usuario y maximicen el impacto en el mercado.
+
+Visión:
+Ser el líder en desarrollo de aplicaciones móviles, integrando tecnología avanzada y diseño excepcional para crear productos que definan el futuro digital.
+
 Servicios que Ofrecemos:
 
-Desarrollo de Aplicaciones Móviles Personalizadas
+1. Desarrollo de Aplicaciones Móviles:
+Aplicaciones nativas para iOS y Android.
+Soluciones multiplataforma con React Native, Flutter y Xamarin.
+Diseño UX/UI atractivo y funcional.
 
-Creación de aplicaciones nativas para iOS y Android.
-Desarrollo de aplicaciones multiplataforma utilizando frameworks como React Native, Flutter y Xamarin.
-Diseño de UX/UI para Aplicaciones Móviles
+2. Estrategia y Consultoría:
+Análisis de requisitos y planificación estratégica.
+Asesoría en tecnología y arquitectura.
+Desarrollo de MVP para validar ideas rápidamente.
 
-Diseño de interfaces de usuario intuitivas y atractivas.
-Pruebas de usabilidad y experiencia de usuario para asegurar una navegación fluida y agradable.
-Consultoría y Estrategia de Aplicaciones Móviles
+3. Integración y Backend:
+Conexión con APIs y servicios backend para funcionalidades avanzadas.
 
-Análisis de requisitos y definición de la estrategia móvil.
-Asesoramiento sobre la mejor tecnología y arquitectura a utilizar.
-Desarrollo de MVP (Producto Mínimo Viable)
+4. Pruebas y Garantía de Calidad:
+Evaluaciones funcionales, de rendimiento y seguridad.
+Aseguramiento de calidad para diversos dispositivos.
 
-Conexión de la aplicación móvil con servicios backend y APIs para funcionalidades como autenticación, bases de datos, servicios en la nube, etc.
-Pruebas y Garantía de Calidad (QA)
+5. Mantenimiento y Optimización:
+Actualizaciones regulares y soporte continuo.
+Mejora en velocidad y eficiencia de la aplicación.
 
-Pruebas funcionales, de rendimiento y de seguridad.
-Aseguramiento de calidad para garantizar que la aplicación funcione correctamente en diferentes dispositivos y sistemas operativos.
-Mantenimiento y Soporte Continuo
+6. Marketing y Estrategias de Lanzamiento:
+Estrategias de marketing y optimización en tiendas de aplicaciones (ASO).
 
-Actualizaciones regulares y mejoras de la aplicación.
-Soporte técnico para resolver problemas y mantener la aplicación funcionando sin problemas.
-Optimización de Rendimiento
+7. Innovación y Especialización:
+Desarrollo para IoT y wearables.
+Implementación de localización y geolocalización.
+Creación de juegos con Unity y Unreal Engine.
 
-Mejora de la velocidad y eficiencia de la aplicación.
-Optimización del uso de recursos como la memoria y la batería.
-Marketing y Estrategias de Lanzamiento
-
-Asesoramiento en estrategias de lanzamiento y marketing para aplicaciones móviles.
-Optimización de la ficha de la aplicación en las tiendas de aplicaciones (ASO: App Store Optimization).
-Desarrollo de Aplicaciones IoT y Wearables
-
-Implementación de medidas de seguridad para proteger los datos de los usuarios.
-Cumplimiento de normativas de privacidad y protección de datos.
-Consultoría en Monetización de Aplicaciones
+8. Seguridad y Monetización:
+Protección de datos y cumplimiento de normativas de privacidad.
+Estrategias de monetización: publicidad, compras y suscripciones
