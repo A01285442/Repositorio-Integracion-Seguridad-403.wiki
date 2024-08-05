@@ -10,7 +10,7 @@ Otros Integrantes: Fernando Cruz Elizondo
 
 Otros Integrantes: Adrián Alejandro Galván Salgado
 
-Servicios que Ofrecemos
+Servicios que Ofrecemos:
 
 Desarrollo de Aplicaciones Móviles Personalizadas
 
