@@ -4,7 +4,7 @@ Integrantes:
 
 Lider: Jorge Eduardo Morales Villalobos
 
-Segundo al Mando: Axel Eduardo Iparrea Ramos
+Sub-Lider: Axel Eduardo Iparrea Ramos
 
 Otros Integrantes: Fernando Cruz Elizondo
 
