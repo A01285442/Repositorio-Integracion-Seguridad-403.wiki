@@ -2,3 +2,4 @@
 ![2](https://github.com/user-attachments/assets/4e4b521b-012f-452e-b9b5-7ef40003b75a)
 ![3](https://github.com/user-attachments/assets/d82d1c72-f9f3-426d-9d3c-1e4a8d2b27f5)
 ![4](https://github.com/user-attachments/assets/2c1dcc39-101c-4063-a7cd-05db3ab51b78)
+![curriculum Esteban](https://github.com/user-attachments/assets/d4dbc689-5483-4c6f-8a4e-31049c61be57)
